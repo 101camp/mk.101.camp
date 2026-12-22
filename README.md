@@ -8,4 +8,4 @@
 
 - L1 zone WAF: 待具备 `Zone WAF:Edit` 权限的 Cloudflare token 后启用
 
-说明与验证: fail: the '101camp/mk.101.camp' repository has disabled issues
+说明与验证: https://github.com/101camp/mk.101.camp/issues/1
